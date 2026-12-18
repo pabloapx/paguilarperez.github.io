@@ -63,3 +63,9 @@ img { max-width: 100%; height: auto; }
   .nav-footer { gap: .6rem; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto !important; } }
+
+@media (max-width: 767px) {
+  div.quarto-about-trestles .about-entity { flex: none !important; }
+  div.quarto-about-trestles .about-entity .about-links { flex-direction: row; width: auto; padding-bottom: 0; }
+  div.quarto-about-trestles .about-entity .about-links .about-link { flex: none; }
+}
