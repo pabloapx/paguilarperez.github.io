@@ -1,6 +1,6 @@
 /* A restrained academic layout, inspired by the user's Quarto references. */
 :root { --ink: #253b4b; --accent: #237b79; --muted: #59656e; --rule: #dce3e6; }
-body { color: #293943; background: #fff; line-height: 1.7; -webkit-font-smoothing: antialiased; }
+body { font-family: Helvetica, "Helvetica Neue", Arial, sans-serif; color: #293943; background: #fff; line-height: 1.7; -webkit-font-smoothing: antialiased; }
 a { color: #236d72; text-underline-offset: .2em; text-decoration-thickness: 1px; }
 a:hover { color: #12484d; }
 a:focus-visible, summary:focus-visible, button:focus-visible { outline: 3px solid #d6a64c; outline-offset: 4px; }
@@ -12,9 +12,9 @@ a:focus-visible, summary:focus-visible, button:focus-visible { outline: 3px soli
 #quarto-content { padding-top: 2rem; }
 main.content { padding-top: 1rem; padding-bottom: 3.5rem; }
 h1, h2, h3 { color: var(--ink); letter-spacing: -.025em; }
-h1 { font-family: Georgia, 'Times New Roman', serif; font-weight: 400; font-size: clamp(2.2rem,4vw,3rem); }
+h1 { font-family: Helvetica, "Helvetica Neue", Arial, sans-serif; font-weight: 400; font-size: clamp(2.2rem,4vw,3rem); }
 h2 { font-size: 1.4rem; font-weight: 600; margin-top: 2.7rem; border-bottom: 1px solid var(--rule); padding-bottom: .6rem; }
-h3 { font-family: Georgia, 'Times New Roman', serif; font-size: 1.34rem; font-weight: 400; line-height: 1.4; }
+h3 { font-family: Helvetica, "Helvetica Neue", Arial, sans-serif; font-size: 1.34rem; font-weight: 400; line-height: 1.4; }
 .quarto-title .subtitle { color: var(--muted); font-size: 1.1rem; margin-top: .75rem; }
 #title-block-header { margin-bottom: 2rem; }
 div.quarto-about-trestles { align-items: flex-start; padding-top: 1.4rem !important; }
@@ -69,3 +69,11 @@ img { max-width: 100%; height: auto; }
   div.quarto-about-trestles .about-entity .about-links { flex-direction: row; width: auto; padding-bottom: 0; }
   div.quarto-about-trestles .about-entity .about-links .about-link { flex: none; }
 }
+
+/* Language links stay compact and identifiable without relying on color alone. */
+.policy-links { margin-top: .9rem; }
+.language-badge { display: inline-flex; align-items: center; justify-content: center; min-width: 2.5rem; min-height: 2rem; margin-right: .4rem; padding: .2rem .55rem; border-radius: 4px; font-size: .85rem; font-weight: 600; line-height: 1.4; text-decoration: none; border: 1px solid transparent; }
+.lang-en { color: #15574e; background: #e3f2ed; border-color: #b7d9d0; }
+.lang-fr { color: #284f80; background: #e8eff9; border-color: #bfd0e9; }
+.lang-en:hover { color: #103f39; background: #d3e9e1; }
+.lang-fr:hover { color: #1b385d; background: #d7e4f6; }

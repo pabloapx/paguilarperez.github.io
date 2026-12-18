@@ -1,6 +1,6 @@
 ---
-title: "Pablo Aguilar Pérez, PhD"
-pagetitle: "Pablo Aguilar Pérez | Research economist"
+title: "Pablo Aguilar-Pérez, PhD"
+pagetitle: "Pablo Aguilar-Pérez | Research economist"
 image: assets/portrait.jpg
 about:
   template: trestles
@@ -25,11 +25,9 @@ Institut Français d'Économie · Sciences Po, Paris
 
 ## Welcome
 
-I am a research economist at the [Institut Français d'Économie (IFE)](https://ife.eco/), Sciences Po Paris (formerly CEPII).
+I am a research economist at the [Institut Français d'Économie (IFE)](https://ife.eco/), Sciences Po Paris (ex-[CEPII](https://www.cepii.fr/)).
 
-My research focuses on international macro-financial issues: how monetary policy and global shocks travel across borders, the stability of financial systems, and sovereign access to finance.
-
-I work on **international macroeconomics, monetary policy, financial stability, emerging economies and sovereign debt**, with an interest in climate change.
+I work on **international macrofinance**, in particular monetary policy, central banks, the international monetary system and emerging economies.
 
 ::: {.home-section}
 ## Research
@@ -42,9 +40,9 @@ My published work examines the remittance channel of US monetary policy, life in
 ::: {.home-section}
 ## Current projects
 
-I am working on the history of central bank balance sheets and financial crises, and on the role of remittances and credit in buffering climate shocks in Mexico.
+I am currently working on the **Historical Central Bank Balance Sheets (HCBBS) database**.
 
-[Central bank data and research tools](data.qmd){.text-link}
+[Explore the HCBBS database](data.qmd){.text-link}
 :::
 
 ::: {.home-section}
@@ -52,5 +50,5 @@ I am working on the history of central bank balance sheets and financial crises,
 
 [pablo.aguilarperez@sciencespo.fr](mailto:pablo.aguilarperez@sciencespo.fr)
 
-Outside economics, my interests include politics, cinema and brutalist architecture.
+Outside economics, my interests include politics, cinema and brutalist architecture!
 :::

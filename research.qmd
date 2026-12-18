@@ -1,11 +1,6 @@
 ---
 title: "Research"
-subtitle: "International macroeconomics, monetary policy and financial stability"
 ---
-
-::: {.section-intro}
-Publications and ongoing projects on the international transmission of shocks, financial institutions and sovereign finance.
-:::
 
 ## Publications
 
@@ -13,7 +8,7 @@ Publications and ongoing projects on the international transmission of shocks, f
 ### Gatekeepers of the Market? IMF Surveillance and Sovereign Access to Global Finance
 
 ::: {.paper-meta}
-Pablo Aguilar Pérez · 2026<br>
+Pablo Aguilar-Pérez · 2026<br>
 *The Review of International Organizations*
 :::
 
@@ -26,7 +21,7 @@ Pablo Aguilar Pérez · 2026<br>
 ### Global Spillovers of US Monetary Policy: New Insights from the Remittance Channel
 
 ::: {.paper-meta}
-Pablo Aguilar Pérez · 2026 · Published online in 2025<br>
+Pablo Aguilar-Pérez · 2026 · Published online in 2025<br>
 *Review of World Economics*, 162, 957–991
 :::
 
@@ -43,7 +38,7 @@ Pablo Aguilar Pérez · 2026 · Published online in 2025<br>
 ### Monetary Policy and Life Insurance Profitability: Bancassurance’s Edge in a Low-Yield World
 
 ::: {.paper-meta}
-Pablo Aguilar Pérez · 2026<br>
+Pablo Aguilar-Pérez · 2026<br>
 *The Geneva Papers on Risk and Insurance — Issues and Practice*, 51, 264–298
 :::
 
@@ -56,24 +51,43 @@ Pablo Aguilar Pérez · 2026<br>
 ```
 :::
 
-## Work in progress
+## Working papers
 
-::: {.paper}
-### Absorbing International Shocks through Central Banks: A New Database on Central Bank Balance Sheets
+::: {.paper #hcbbs}
+### The Historical Central Bank Balance Sheets (HCBBS) Database: Reconsidering Central Banking from a Global Perspective
 
-With E. Monnet, F. Morvillier and A. Chenard.
-
-[Explore the research figures](data.qmd#central-bank-balance-sheets)
+::: {.paper-meta}
+With Antonin Chenard, Éric Monnet and Florian Morvillier · 2026<br>
+*Working Paper n° 2026-18*
 :::
+
+::: {.paper-links}
+[Working paper](https://ife.eco/ofce/wp/2026/18/v2/) [Interactive visualizations](https://ife.eco/ofce/wp/2026/18/v2/visualization.html)
+:::
+:::
+
+## Work in progress
 
 ::: {.paper}
 ### Central Bank Balance Sheets and Financial Crises: New Historical Evidence from Advanced and Emerging Economies since 1900
 
-With E. Monnet.
+With Éric Monnet.
 :::
 
 ::: {.paper}
-### Local Buffers to Climate Shocks: Remittances vs. Credit in Mexican Municipalities
+### Central Bank Balance Sheets and International Monetary Policy Spillovers: Evidence from the Dominican Republic, 1947–2025
 
-With T. Jacquet and A. Salmon.
+With Léo-Paul Lechevalier.
+:::
+
+::: {.paper}
+### Diversities of Central Bank Targeted Credit
+
+With Éric Monnet.
+:::
+
+::: {.paper}
+### Central Bank Holdings of Public Debt: Ceteris Paribus
+
+With Éric Monnet.
 :::

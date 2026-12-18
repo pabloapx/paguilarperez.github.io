@@ -2,40 +2,41 @@ project:
   type: website
   output-dir: _site
   render:
-    - "*.qmd"
+    - index.qmd
+    - research.qmd
+    - data.qmd
+    - policy.qmd
   resources:
     - assets/
     - .nojekyll
 
 website:
-  title: "Pablo Aguilar Pérez"
+  title: "Pablo Aguilar-Pérez"
   site-url: https://paguilarperez.github.io
-  description: "Research economist at IFE, Sciences Po Paris. International macroeconomics, monetary policy, financial stability and sovereign debt."
+  description: "Research economist at IFE, Sciences Po Paris. International macrofinance, monetary policy, central banks, the international monetary system and emerging economies."
   favicon: assets/favicon.svg
   navbar:
     background: "#253b4b"
     foreground: "#ffffff"
-    title: "Pablo Aguilar Pérez"
+    title: "Pablo Aguilar-Pérez"
     left:
       - href: index.qmd
         text: Home
       - href: research.qmd
         text: Research
       - href: data.qmd
-        text: Data & tools
-      - href: writing.qmd
-        text: Writing
-      - href: about.qmd
-        text: About
+        text: Data
+      - href: policy.qmd
+        text: Policy
     right:
       - icon: envelope
         href: mailto:pablo.aguilarperez@sciencespo.fr
-        aria-label: Email Pablo Aguilar Pérez
+        aria-label: Email Pablo Aguilar-Pérez
   search:
     location: navbar
     type: overlay
   page-footer:
-    left: "© 2026 Pablo Aguilar Pérez"
+    left: "© 2026 Pablo Aguilar-Pérez"
     right: "Built with [Quarto](https://quarto.org)"
 
 format:
@@ -48,7 +49,8 @@ format:
     smooth-scroll: true
     link-external-newwindow: true
     link-external-icon: false
-    mainfont: "system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif"
+    mainfont: "Helvetica, 'Helvetica Neue', Arial, sans-serif"
+    monofont: "monospace"
     fontsize: 17px
     grid:
       body-width: 1080px

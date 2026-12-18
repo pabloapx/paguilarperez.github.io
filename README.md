@@ -1,4 +1,4 @@
-# Pablo Aguilar Pérez — research website
+# Pablo Aguilar-Pérez — research website
 
 An editable Quarto website intended for **https://paguilarperez.github.io**.
 
@@ -22,9 +22,8 @@ The generated website goes in `_site/` (ignored by Git). Do not edit generated H
 | --- | --- |
 | `index.qmd` | Portrait, biography and contact links |
 | `research.qmd` | Publications, paper links and ongoing research |
-| `data.qmd` | Central bank figures, inflation app and other resources |
-| `writing.qmd` | Writing and policy notes |
-| `about.qmd` | Affiliation, methods, languages and contact |
+| `data.qmd` | HCBBS database, visualization link, asset figure and coverage map |
+| `policy.qmd` | Policy writing with EN and FR language links |
 | `_quarto.yml` | Navigation, site address and Quarto settings |
 | `styles.css` | Layout, colors and typography |
 | `assets/` | Original portrait, figures and favicon |
@@ -60,9 +59,7 @@ No CV file was supplied, so there is no placeholder download. To add one, save y
 
 - Content, portrait and figures migrated from [Pablo's original website](https://sites.google.com/view/pabloaguilarperez/home).
 - Publication dates for the remittance and insurance papers follow the journal records: [Review of World Economics](https://doi.org/10.1007/s10290-025-00600-9) and [The Geneva Papers](https://doi.org/10.1057/s41288-026-00377-4). The remittance article appeared online in 2025 and in the 2026 volume.
-- Ongoing projects are listed as work in progress rather than repeating the original site's time-sensitive “forthcoming in 2026” labels. Confirm their current status before publication.
-- The original site contains two spellings of A. Chenard; this site uses the spelling in its figure credits. Confirm the spelling before publication.
 - The macroeconomist's research organization draws inspiration from [Pauline Wibaux](https://pwibaux.github.io/).
 - The portrait and biography layout draws inspiration from [Catalina Albury](https://alburycatalina.github.io/). The project and `gh-pages` workflow follow [her Quarto and GitHub Pages tutorial](https://github.com/alburycatalina/Personal-Research-Website), with guidance from [Quarto's official documentation](https://quarto.org/docs/publishing/github-pages.html). This is an original implementation, not a copy of her site's source.
 
-This website does not include analytics, tracking scripts or embedded external apps. The existing Shiny application and Google Site writing are linked directly. Central bank figures are existing images; no underlying dataset or download has been invented.
+This website does not include analytics, tracking scripts or embedded external apps. The Data page links to the HCBBS visualization and uses the existing global assets figure. Its coverage map is extracted from the rendered English blog in `blog_pa_hcbbs/_site/relecture/hcbbs/blog.html`. Policy links and ongoing research reflect the author’s December 2026 revisions. The English OFCE link is the supplied blog index; the French link points to the specific HCBBS post.

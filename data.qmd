@@ -1,40 +1,33 @@
 ---
-title: "Data & tools"
-subtitle: "Historical evidence and interactive resources"
+title: "Data"
 ---
 
-## Central bank balance sheets {#central-bank-balance-sheets}
+## Historical Central Bank Balance Sheets (HCBBS) {#central-bank-balance-sheets}
 
-With E. Monnet, F. Morvillier and A. Chenard, I am developing a database on central bank balance sheets to study how central banks absorb international shocks.
+The **Historical Central Bank Balance Sheets (HCBBS) database** brings together historical central bank balance sheets from around the world. It provides a detailed classification of assets and liabilities to study central banking across countries and over time, including in emerging economies.
 
-The figures below come from *Absorbing International Shocks through Central Banks: A New Database on Central Bank Balance Sheets*. The underlying project covers 153 central banks, with historical observations from 1800 to 2024.
+The project is joint work with Antonin Chenard, Éric Monnet and Florian Morvillier. The database will be made available online soon. **Feedback and suggestions are very welcome** — please [get in touch](mailto:pablo.aguilarperez@sciencespo.fr).
+
+[Explore the interactive visualizations](https://ife.eco/ofce/wp/2026/18/v2/visualization.html){.primary-link}
+
+[Read the working paper](https://ife.eco/ofce/wp/2026/18/v2/)
 
 ### Global central bank assets
 
-[![Two panels show central bank assets relative to GDP and their composition between international, domestic and other assets from 1800 to 2024. The number of countries covered is shown below each panel.](assets/central-bank-assets.png)](assets/central-bank-assets.png)
+```{=html}
+<a href="assets/central-bank-assets.png"><img src="assets/central-bank-assets.png" alt="Central bank assets relative to GDP and their composition between international, domestic and other assets, 1800–2024, with sample coverage below each panel." loading="lazy"></a>
+```
 
 ::: {.figure-note}
-Data: 1800–2024. Source: P. Aguilar Pérez, E. Monnet, F. Morvillier and A. Chenard, *Absorbing International Shocks through Central Banks: A New Database on Central Bank Balance Sheets*, work in progress. Click the figure to view it at full size.
+Global central bank assets, their composition and historical sample coverage, 1800–2024. Source: HCBBS. Select the figure to view it at full size.
 :::
 
-### Composition of assets by income group
+### Historical coverage
 
-[![Historical composition of central bank assets by income group, from 1900 to 2024.](assets/central-bank-composition.png)](assets/central-bank-composition.png)
+```{=html}
+<a href="assets/hcbbs-coverage.svg"><img src="assets/hcbbs-coverage.svg" alt="World map showing the share of years documented since central banks were established, between 1800 and 2024. Territories without matched coverage data are grey." loading="lazy"></a>
+```
 
 ::: {.figure-note}
-Data: 1900–2024. Source: the same ongoing central bank balance sheet project. Click the figure to view it at full size.
+Coverage runs from the establishment of each central bank (or 1800 if established earlier) to 2024. A year is covered when at least one balance sheet item is available. Grey territories have no matched coverage data. Present-day borders are used as a geographical reference. Source: HCBBS; Aguilar-Pérez and Monnet, English HCBBS blog. Select the map to view it at full size.
 :::
-
-For questions about the project, [contact me](mailto:pablo.aguilarperez@sciencespo.fr).
-
-## Cumulative inflation tool
-
-An interactive Shiny application for exploring cumulative inflation.
-
-[Open the inflation app](https://pabloaguilar.shinyapps.io/Shinyapp/){.primary-link}
-
-## Monetary policy shocks
-
-The comparison of US monetary policy shocks remains available on my original website.
-
-[View the comparison table](https://sites.google.com/view/pabloaguilarperez/home#h.p6dl1tfl7rhv)
