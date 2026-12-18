@@ -6,6 +6,7 @@ project:
     - research.qmd
     - data.qmd
     - policy.qmd
+    - conferences.qmd
   resources:
     - assets/
     - .nojekyll
@@ -29,6 +30,8 @@ website:
         text: Data
       - href: policy.qmd
         text: Policy
+      - href: conferences.qmd
+        text: Conferences & workshops
     right:
       - icon: envelope
         href: mailto:pablo.aguilarperez@sciencespo.fr
