@@ -9,6 +9,7 @@ project:
   resources:
     - assets/
     - .nojekyll
+    - google68690634351f2534.html
 
 website:
   title: "Pablo Aguilar-Pérez"

@@ -2,6 +2,9 @@
 title: "Pablo Aguilar-Pérez, PhD"
 pagetitle: "Pablo Aguilar-Pérez | Research economist"
 image: assets/portrait.jpg
+include-in-header:
+  - text: |
+      <meta name="google-site-verification" content="H1nEKrJK1qVI-q3eCInu5vKBLyfYtW6tUSePTi3PFCw" />
 about:
   template: trestles
   image: assets/portrait.jpg
