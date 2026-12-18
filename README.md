@@ -4,7 +4,7 @@ An editable Quarto website intended for **https://paguilarperez.github.io**.
 
 ## Preview and edit
 
-Open this folder in RStudio, VS Code or your preferred editor. Quarto is the only build dependency; these pages do not require R, Python or package installation.
+For RStudio, double-click `paguilarperez.Rproj` in this folder, then open `index.qmd` and click **Render** to preview the home page. To preview the whole website, run `quarto preview` in RStudio’s Terminal tab. You can also use VS Code or another editor. Quarto is the only build dependency; these pages do not require R, Python or package installation.
 
 ```sh
 quarto preview
