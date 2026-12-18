@@ -1,5 +1,5 @@
 /* A restrained academic layout, inspired by the user's Quarto references. */
-:root { --ink: #253b4b; --accent: #237b79; --muted: #59656e; --rule: #dce3e6; }
+:root { --ink: #21606E; --accent: #237b79; --muted: #59656e; --rule: #dce3e6; }
 body { font-family: Helvetica, "Helvetica Neue", Arial, sans-serif; color: #293943; background: #fff; line-height: 1.7; -webkit-font-smoothing: antialiased; }
 a { color: #236d72; text-underline-offset: .2em; text-decoration-thickness: 1px; }
 a:hover { color: #12484d; }

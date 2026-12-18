@@ -16,7 +16,7 @@ website:
   description: "Research economist at IFE, Sciences Po Paris. International macrofinance, monetary policy, central banks, the international monetary system and emerging economies."
   favicon: assets/favicon.svg
   navbar:
-    background: "#253b4b"
+    background: "#21606E"
     foreground: "#ffffff"
     title: "Pablo Aguilar-Pérez"
     left:
