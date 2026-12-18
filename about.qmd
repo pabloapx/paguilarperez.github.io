@@ -1,0 +1,30 @@
+---
+title: "About & contact"
+subtitle: "Pablo Aguilar Pérez, PhD"
+---
+
+## Affiliation
+
+Research economist at the [Institut Français d'Économie (IFE)](https://ife.eco/), Sciences Po Paris (formerly CEPII).
+
+## Research interests
+
+International macroeconomics, monetary policy, financial stability, emerging economies, sovereign debt and climate change.
+
+## Methods & programming
+
+I work with R, Python, Stata and EViews. My econometric interests include time series and panel data, nonlinear econometrics, vector autoregressions, local projections and difference-in-differences. I also work with GIS data, web scraping and data analysis, and have experience drafting policy briefings.
+
+## Languages
+
+Spanish and French (native); English (fluent, C1 IELTS); Russian (beginner, A2).
+
+## Beyond research
+
+Politics, cinema and brutalist architecture.
+
+## Contact
+
+For research inquiries, email [pablo.aguilarperez@sciencespo.fr](mailto:pablo.aguilarperez@sciencespo.fr).
+
+[ORCID](https://orcid.org/0000-0002-2336-3870) · [LinkedIn](https://www.linkedin.com/in/pablo-aguilar-p%C3%A9rez-1a3961a9/)

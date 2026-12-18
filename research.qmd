@@ -1,0 +1,79 @@
+---
+title: "Research"
+subtitle: "International macroeconomics, monetary policy and financial stability"
+---
+
+::: {.section-intro}
+Publications and ongoing projects on the international transmission of shocks, financial institutions and sovereign finance.
+:::
+
+## Publications
+
+::: {.paper #imf-surveillance}
+### Gatekeepers of the Market? IMF Surveillance and Sovereign Access to Global Finance
+
+::: {.paper-meta}
+Pablo Aguilar Pérez · 2026<br>
+*The Review of International Organizations*
+:::
+
+::: {.paper-links}
+[Journal article](https://doi.org/10.1007/s11558-026-09641-7) [Working paper · HAL](https://hal.science/hal-05158115v1)
+:::
+:::
+
+::: {.paper #remittances}
+### Global Spillovers of US Monetary Policy: New Insights from the Remittance Channel
+
+::: {.paper-meta}
+Pablo Aguilar Pérez · 2026 · Published online in 2025<br>
+*Review of World Economics*, 162, 957–991
+:::
+
+::: {.paper-links}
+[Journal article](https://doi.org/10.1007/s10290-025-00600-9) [Working paper · CEPII](https://www.cepii.fr/CEPII/en/publications/wp/abstract.asp?NoDoc=14925)
+:::
+
+```{=html}
+<details class="paper-summary"><summary>Research summary</summary><p>Using local projections for eight remittance-sending and 41 recipient countries, this paper studies how unexpected US monetary tightening affects remittances. Responses differ across recipient countries with different degrees of remittance dependence and migrant profiles.</p></details>
+```
+:::
+
+::: {.paper #life-insurance}
+### Monetary Policy and Life Insurance Profitability: Bancassurance’s Edge in a Low-Yield World
+
+::: {.paper-meta}
+Pablo Aguilar Pérez · 2026<br>
+*The Geneva Papers on Risk and Insurance — Issues and Practice*, 51, 264–298
+:::
+
+::: {.paper-links}
+[Journal article](https://doi.org/10.1057/s41288-026-00377-4) [Working paper · HAL](https://hal.science/hal-04947214/)
+:::
+
+```{=html}
+<details class="paper-summary"><summary>Research summary</summary><p>Evidence from 31 leading French life insurers over 2009–2018 shows how monetary policy affects profitability in a low-interest-rate environment. Bancassurers adjust credited rates faster than other insurers, helping them preserve margins.</p></details>
+```
+:::
+
+## Work in progress
+
+::: {.paper}
+### Absorbing International Shocks through Central Banks: A New Database on Central Bank Balance Sheets
+
+With E. Monnet, F. Morvillier and A. Chenard.
+
+[Explore the research figures](data.qmd#central-bank-balance-sheets)
+:::
+
+::: {.paper}
+### Central Bank Balance Sheets and Financial Crises: New Historical Evidence from Advanced and Emerging Economies since 1900
+
+With E. Monnet.
+:::
+
+::: {.paper}
+### Local Buffers to Climate Shocks: Remittances vs. Credit in Mexican Municipalities
+
+With T. Jacquet and A. Salmon.
+:::

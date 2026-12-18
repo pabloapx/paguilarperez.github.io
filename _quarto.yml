@@ -1,0 +1,58 @@
+project:
+  type: website
+  output-dir: _site
+  render:
+    - "*.qmd"
+  resources:
+    - assets/
+    - .nojekyll
+
+website:
+  title: "Pablo Aguilar Pérez"
+  site-url: https://paguilarperez.github.io
+  description: "Research economist at IFE, Sciences Po Paris. International macroeconomics, monetary policy, financial stability and sovereign debt."
+  favicon: assets/favicon.svg
+  navbar:
+    background: "#253b4b"
+    foreground: "#ffffff"
+    title: "Pablo Aguilar Pérez"
+    left:
+      - href: index.qmd
+        text: Home
+      - href: research.qmd
+        text: Research
+      - href: data.qmd
+        text: Data & tools
+      - href: writing.qmd
+        text: Writing
+      - href: about.qmd
+        text: About
+    right:
+      - icon: envelope
+        href: mailto:pablo.aguilarperez@sciencespo.fr
+        aria-label: Email Pablo Aguilar Pérez
+  search:
+    location: navbar
+    type: overlay
+  page-footer:
+    left: "© 2026 Pablo Aguilar Pérez"
+    right: "Built with [Quarto](https://quarto.org)"
+
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    lang: en
+    toc: false
+    anchor-sections: true
+    smooth-scroll: true
+    link-external-newwindow: true
+    link-external-icon: false
+    mainfont: "system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif"
+    fontsize: 17px
+    grid:
+      body-width: 1080px
+      margin-width: 0px
+
+execute:
+  freeze: auto

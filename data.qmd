@@ -1,0 +1,40 @@
+---
+title: "Data & tools"
+subtitle: "Historical evidence and interactive resources"
+---
+
+## Central bank balance sheets {#central-bank-balance-sheets}
+
+With E. Monnet, F. Morvillier and A. Chenard, I am developing a database on central bank balance sheets to study how central banks absorb international shocks.
+
+The figures below come from *Absorbing International Shocks through Central Banks: A New Database on Central Bank Balance Sheets*. The underlying project covers 153 central banks, with historical observations from 1800 to 2024.
+
+### Global central bank assets
+
+[![Two panels show central bank assets relative to GDP and their composition between international, domestic and other assets from 1800 to 2024. The number of countries covered is shown below each panel.](assets/central-bank-assets.png)](assets/central-bank-assets.png)
+
+::: {.figure-note}
+Data: 1800–2024. Source: P. Aguilar Pérez, E. Monnet, F. Morvillier and A. Chenard, *Absorbing International Shocks through Central Banks: A New Database on Central Bank Balance Sheets*, work in progress. Click the figure to view it at full size.
+:::
+
+### Composition of assets by income group
+
+[![Historical composition of central bank assets by income group, from 1900 to 2024.](assets/central-bank-composition.png)](assets/central-bank-composition.png)
+
+::: {.figure-note}
+Data: 1900–2024. Source: the same ongoing central bank balance sheet project. Click the figure to view it at full size.
+:::
+
+For questions about the project, [contact me](mailto:pablo.aguilarperez@sciencespo.fr).
+
+## Cumulative inflation tool
+
+An interactive Shiny application for exploring cumulative inflation.
+
+[Open the inflation app](https://pabloaguilar.shinyapps.io/Shinyapp/){.primary-link}
+
+## Monetary policy shocks
+
+The comparison of US monetary policy shocks remains available on my original website.
+
+[View the comparison table](https://sites.google.com/view/pabloaguilarperez/home#h.p6dl1tfl7rhv)

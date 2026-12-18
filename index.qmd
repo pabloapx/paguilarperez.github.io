@@ -1,0 +1,56 @@
+---
+title: "Pablo Aguilar Pérez, PhD"
+pagetitle: "Pablo Aguilar Pérez | Research economist"
+image: assets/portrait.jpg
+about:
+  template: trestles
+  image: assets/portrait.jpg
+  image-shape: rectangle
+  image-width: 17em
+  links:
+    - icon: envelope
+      text: Email
+      href: mailto:pablo.aguilarperez@sciencespo.fr
+    - text: ORCID
+      href: https://orcid.org/0000-0002-2336-3870
+    - icon: linkedin
+      text: LinkedIn
+      href: https://www.linkedin.com/in/pablo-aguilar-p%C3%A9rez-1a3961a9/
+---
+
+::: {.profile-role}
+Research economist<br>
+Institut Français d'Économie · Sciences Po, Paris
+:::
+
+## Welcome
+
+I am a research economist at the [Institut Français d'Économie (IFE)](https://ife.eco/), Sciences Po Paris (formerly CEPII).
+
+My research focuses on international macro-financial issues: how monetary policy and global shocks travel across borders, the stability of financial systems, and sovereign access to finance.
+
+I work on **international macroeconomics, monetary policy, financial stability, emerging economies and sovereign debt**, with an interest in climate change.
+
+::: {.home-section}
+## Research
+
+My published work examines the remittance channel of US monetary policy, life insurers' responses to low interest rates, and IMF surveillance and sovereign market access.
+
+[Publications and ongoing research](research.qmd){.text-link}
+:::
+
+::: {.home-section}
+## Current projects
+
+I am working on the history of central bank balance sheets and financial crises, and on the role of remittances and credit in buffering climate shocks in Mexico.
+
+[Central bank data and research tools](data.qmd){.text-link}
+:::
+
+::: {.home-section}
+## Get in touch
+
+[pablo.aguilarperez@sciencespo.fr](mailto:pablo.aguilarperez@sciencespo.fr)
+
+Outside economics, my interests include politics, cinema and brutalist architecture.
+:::
